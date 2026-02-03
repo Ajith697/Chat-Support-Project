@@ -53,5 +53,5 @@ Or use the interactive UI at `http://localhost:8000/docs`.
 - `app.py`: FastAPI application.
 - `main.py`: CLI entry point.
 
-## License
+### License
 MIT
